@@ -1,5 +1,5 @@
-# MCxxxx Family Language Reference
-### Introduction
+# SHENZHEN MANUAL REFERENCE
+## Introduction
 The MCxxxx family of microcontrollers employs a common programming system to simplify system design and
 reduce new product development time. A program written for one member of the MCxxxx family can be re-used in any
 other MCxxxx microcontroller with few or no changes (see note [1]).
@@ -30,7 +30,7 @@ loop: # until ACC is ten
 end:
  mov 0 acc # reset counter
 ```
-### Comments
+## Comments
 Any text following a “#” symbol is ignored until the end of the line. Comments improve developer productivity by
 allowing the behavior of code to be described in-line with the program itself.
 ### Labels
@@ -44,7 +44,7 @@ must be executed to enable conditional instructions.
 
  For an example of conditional instructions in use, see Application Note 650: Touch-Activated Light Controller.
 
-### Registers
+## Registers
 Registers are used as sources and destinations for data manipulated by MCxxxx instructions. The set of registers
 varies between MCxxxx models. It is an error to use a register in a microcontroller program if that register is not present on that microcontroller.
 
@@ -63,7 +63,7 @@ I/O or XBus interface. Refer to the appropriate datasheet for details on pin fun
 null is a pseudo-register. Reading from the null register produces the value 0. Writing to the null register has
 no effect.
 
-### Instruction Operands
+## Instruction Operands
 Each type of instruction requires a fixed number of operands. If an instruction has any associated operands, they
 must appear following the instruction name, separated by spaces. For the benefit of development productivity, the
 MCxxxx programming system does not require the use of redundant punctuation to separate instruction operands.
@@ -78,7 +78,7 @@ R/I | Register or integer | Integer values must be in the range -999 to 999.
 P | Pin register (p0, p1, etc.)
 L | Label | Labels used as operands must be defined elsewhere in the program.
 
-### Basic Instructions
+## Basic Instructions
 ```nop```
 
 This instruction has no effect.
@@ -99,7 +99,7 @@ Sleep for the number of time units specified by the operand.
 
 Sleep until data is available to be read on the XBus pin specified by the operand.
 
-### Arithmetic Instructions
+## Arithmetic Instructions
 Registers can store integer values between -999 and 999, inclusive. If an arithmetic operation would produce a
 result outside this range, the closest allowed value is stored instead. For example, if acc contains the value 800 and
 the instruction add 400 is executed, then the value 999 will be stored in acc.
@@ -141,7 +141,7 @@ acc | Instruction | acc’
 596 | dst 1 7 | 576
 596 | dst 2 7 | 796
 
-### Test Instructions
+## Test Instructions
 For more information on conditional execution and the “+” or “-” symbols, see Conditional Execution, page 2.
 
 ```teq R/I R/I```
