@@ -1,1 +1,2 @@
 - [Language Reference](/Spinnernicholas/SHENZHEN-IO/wiki/Language-Reference)
+- [ComponentReference](/Spinnernicholas/SHENZHEN-IO/wiki/Component-Reference)
