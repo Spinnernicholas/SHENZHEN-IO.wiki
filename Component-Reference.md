@@ -21,7 +21,7 @@
 
 ## LC70Gxx SIMPLE I/O LOGIC GATE FAMILY
 ### LC70G04 INVERTER
-![LC70G04](https://user-images.githubusercontent.com/2651095/188758846-bbf125b1-c404-4edb-b1c0-ae673463526e.png)
+![LC70G04](https://user-images.githubusercontent.com/2651095/188759299-b09cfc00-ed30-42eb-ba39-33071d943d10.png)
 
 ### LC70G08 AND GATE
 ![LC70G08](https://user-images.githubusercontent.com/2651095/188758849-8e9c4c3f-1838-4e38-a29c-71e361051b4a.png)
