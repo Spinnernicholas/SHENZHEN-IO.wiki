@@ -83,7 +83,9 @@ acc | Instruction | acc’
 # TEST INSTRUCTIONS
 
 ## TEQ
-```teq R/I R/I```
+```
+teq R/I R/I
+```
 
 Test if the value of the first operand (A) is equal to the value of the second operand (B).
 
@@ -93,7 +95,9 @@ A is equal to B | Enabled | Disabled
 A is not equal to B | Disabled | Enabled
 
 ## TGT
-```tgt R/I R/I```
+```
+tgt R/I R/I
+```
 
 Test if the value of the first operand (A) is greater than the value of the second operand (B).
 
@@ -103,7 +107,9 @@ A is greater than B | Enabled | Disabled
 A is not greater than B | Disabled | Enabled
 
 ## TLT
-```tlt R/I R/I```
+```
+tlt R/I R/I
+```
 
 Test if the value of the first operand (A) is less than the value of the second operand (B).
 
@@ -113,7 +119,9 @@ A is less than B | Enabled | Disabled
 A is not less than B | Disabled | Enabled
 
 ## TCP
-```tcp R/I R/I```
+```
+tcp R/I R/I
+```
 
 Compare the value of the first operand (A) to the value of the second operand (B).
 Condition | Effect on ‘+’ Instructions | Effect on ‘-’ Instructions
