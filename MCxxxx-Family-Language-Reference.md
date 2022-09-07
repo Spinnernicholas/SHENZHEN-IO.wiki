@@ -81,6 +81,7 @@ acc | Instruction | acc’
 
 
 # TEST INSTRUCTIONS
+
 ## TEQ
 ```teq R/I R/I```
 
@@ -136,6 +137,18 @@ It works even better if the center state does nothing.
 tcp acc 0
 + nop
 - nop
+```
+
+## TEST CHAINING
+As with real world assembly languages, these instructions appear to set flags under the hood that will remain set until a new test instruction is executed. This means that you can only chain the same sign and you cannot alternate.
+
+Example:
+```
+tlt acc 20
+- tlt acc 40
+- tlt acc 60
+- nop #acc >= 60
++ nop #acc < 60 | acc < 40 | acc < 20
 ```
 
 # SECRET INSTRUCTIONS
