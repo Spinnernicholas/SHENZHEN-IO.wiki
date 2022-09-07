@@ -121,6 +121,23 @@ A is greater than B | Enabled | Disabled
 A is equal to B | Disabled | Disabled
 A is less than B | Disabled | Enabled
 
+Can be used to switch between 3 states, if the center state value is a single integer.
+```
+tcp acc 0
++ nop
++ jmp a
+- nop
+- jmp a
+nop
+a:
+```
+It works even better if the center state does nothing.
+```
+tcp acc 0
++ nop
+- nop
+```
+
 # SECRET INSTRUCTIONS
 
 ## GEN
