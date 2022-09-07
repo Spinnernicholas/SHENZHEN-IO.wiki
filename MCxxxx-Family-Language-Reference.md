@@ -164,9 +164,17 @@ tlt acc 20
 ## GEN
 ```
 gen P R/I R/I
+```
+```
 gen P X Y
 ```
-
+is equivalent to:
+```
+mov 100 P
+slp X
+mov 0 P
+slp Y
+```
 ## INITIALIZATION CONDITIONAL
 Adding the "@" condition to an instruction ensures that it is only executed once.
 
