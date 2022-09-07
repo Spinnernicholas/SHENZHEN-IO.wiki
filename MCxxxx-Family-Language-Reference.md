@@ -1,3 +1,17 @@
+# BASIC INSTRUCTIONS
+# ARITHMETIC INSTRUCTIONS
+# TEST INSTRUCTIONS
+# SECRET INSTRUCTIONS
+
+## PULSE
+```
+gen P R/I R/I
+gen P X Y
+```
+
+## INITIALIZATION CONDITIONAL
+Adding the "@" condition to an instruction ensures that it is only executed once.
+
 # SHENZHEN MANUAL REFERENCE
 ## Introduction
 The MCxxxx family of microcontrollers employs a common programming system to simplify system design and
