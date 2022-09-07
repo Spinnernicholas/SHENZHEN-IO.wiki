@@ -1,9 +1,129 @@
 # BASIC INSTRUCTIONS
+## NOP
+```
+nop
+```
+This instruction has no effect.
+
+## MOV
+```
+mov R/I R
+```
+Copy the value of the first operand into the second operand.
+
+## JMP
+```
+jmp L
+```
+Jump to the instruction following the specified label.
+
+## SLEEP
+### SLP
+```
+slp R/I
+```
+Sleep for the number of time units specified by the operand.
+### SLX
+```
+slx P
+```
+Sleep until data is available to be read on the XBus pin specified by the operand.
+
 # ARITHMETIC INSTRUCTIONS
+## ADD
+```
+add R/I
+```
+Add the value of the first operand to the value of the acc register and store the result in the acc register
+
+## SUB
+```
+sub R/I
+```
+Subtract the value of the first operand from the value of the acc register and store the result in the acc register
+
+## MUL
+```
+mul R/I
+```
+Multiply the value of the first operand by the value of the acc register and store the result in the acc register
+
+## NOY
+```
+not
+```
+If the value in acc is 0, store a value of 100 in acc. Otherwise, store a value of 0 in acc.
+
+## DIGIT OPERATIONS
+### DGT
+```
+dgt R/I
+```
+Isolate the specified digit of the value in the acc register and store the result in the acc register.
+
+acc | Instruction | acc’
+-|-|-
+596 | dgt 0 | 6
+596 | dgt 1 | 9
+596 | dgt 2 | 5
+
+### DST
+```
+dst R/I R/I
+```
+Set the digit of acc specified by the first operand to the value of the second operand.
+
+acc | Instruction | acc’
+-|-|-
+596 | dst 0 7 | 597
+596 | dst 1 7 | 576
+596 | dst 2 7 | 796
+
+
 # TEST INSTRUCTIONS
+## TEQ
+```teq R/I R/I```
+
+Test if the value of the first operand (A) is equal to the value of the second operand (B).
+
+Condition | Effect on ‘+’ Instructions | Effect on ‘-’ Instructions
+-|-|-
+A is equal to B | Enabled | Disabled
+A is not equal to B | Disabled | Enabled
+
+## TGT
+```tgt R/I R/I```
+
+Test if the value of the first operand (A) is greater than the value of the second operand (B).
+
+Condition | Effect on ‘+’ Instructions | Effect on ‘-’ Instructions
+-|-|-
+A is greater than B | Enabled | Disabled
+A is not greater than B | Disabled | Enabled
+
+## TLT
+```tlt R/I R/I```
+
+Test if the value of the first operand (A) is less than the value of the second operand (B).
+
+Condition | Effect on ‘+’ Instructions | Effect on ‘-’ Instructions
+-|-|-
+A is less than B | Enabled | Disabled
+A is not less than B | Disabled | Enabled
+
+## TCP
+```tcp R/I R/I```
+
+Compare the value of the first operand (A) to the value of the second operand (B).
+Condition | Effect on ‘+’ Instructions | Effect on ‘-’ Instructions
+-|-|-
+A is greater than B | Enabled | Disabled
+A is equal to B | Disabled | Disabled
+A is less than B | Disabled | Enabled
+
 # SECRET INSTRUCTIONS
 
-## PULSE
+## GEN
 ```
 gen P R/I R/I
 gen P X Y
